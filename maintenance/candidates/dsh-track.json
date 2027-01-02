@@ -1,0 +1,11 @@
+{
+  "component": "dsh-track",
+  "source": "git",
+  "mode": "fork",
+  "baseline": "49991c6ee0be954daf38c5429f8148e3cf4c6137",
+  "available": "f2972117c1ffe6772346b49a1ac232ddf568e32a",
+  "repository": "https://github.com/dsh-external/dsh-track.git",
+  "diffDocument": "docs/plugins/dsh-track.md",
+  "checkedAt": "2027-01-02T10:32:37.729Z",
+  "action": "Rebase the fork manually, replay or delete every documented diff, then run the release-level test matrix."
+}
