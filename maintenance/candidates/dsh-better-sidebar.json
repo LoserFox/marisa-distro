@@ -1,0 +1,12 @@
+{
+  "component": "dsh-better-sidebar",
+  "source": "npm",
+  "mode": "fork",
+  "package": "dsh-better-sidebar",
+  "currentVersion": "0.16.0",
+  "available": "0.37.0",
+  "repository": "https://github.com/omdsh-dev/DSH-better-sidebar.git",
+  "diffDocument": "docs/plugins/dsh-better-sidebar.md",
+  "checkedAt": "2027-01-02T10:30:49.953Z",
+  "action": "Review the published npm tarball manually, then update the vendored snapshot, manifest, profile, and lockfile. This candidate does not modify plugins automatically."
+}
