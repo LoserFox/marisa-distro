@@ -1,0 +1,11 @@
+{
+  "component": "mnemon",
+  "source": "npm",
+  "mode": "mirror",
+  "package": "dsh-mnemon",
+  "currentVersion": "0.2.13",
+  "available": "1.0.13",
+  "repository": "https://github.com/omdsh-dev/dsh-mnemon.git",
+  "checkedAt": "2027-01-02T10:30:55.486Z",
+  "action": "Review the published npm tarball manually, then update the vendored snapshot, manifest, profile, and lockfile. This candidate does not modify plugins automatically."
+}
